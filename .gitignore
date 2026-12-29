@@ -1,0 +1,5 @@
+# Nur die verschluesselte Seite darf ins Repository
+*
+!.gitignore
+!README.md
+!index.html
